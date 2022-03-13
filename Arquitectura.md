@@ -4,3 +4,7 @@ El siguiente caso de uso hace referencia a las actividades relacionadas con los 
 
 Este caso de uso representa las actividades para patrocinar y alojar a un evento.
 ![Caso de uso organizacion](https://i.imgur.com/DRHQQOO.png)
+
+# Diagrama UML de modelo
+
+![Modelo UML](https://i.imgur.com/AlmZhOo.png)
