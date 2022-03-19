@@ -7,4 +7,4 @@ Este caso de uso representa las actividades para patrocinar y alojar a un evento
 
 # Diagrama UML de modelo
 
-![Modelo UML](https://i.imgur.com/AlmZhOo.png)
+![Modelo UML](https://i.imgur.com/hvp9Jte.png)
